@@ -11,3 +11,11 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 Diagrama de Caso de Uso
 
 ![Diagrama](https://i.imgur.com/KiAsRgj.png)
+
+Casos de Uso:
+1) O sistema apresenta as regras do jogo
+2) O jogador inicia o jogo
+3) O sistema cria o espaço para o jogador colocar a sua primeira tentativa de palavra
+4) O jogador insere uma palavra no espaço 
+5) O sistema valida a palavra
+6) O jogador finaliza o jogo.
