@@ -7,3 +7,7 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 4. Pretendemos fazer um jogo fácil que pessoas entediadas possam utilizar para matar o tempo. Ou seja, não faz sentido forçar que estas façam login, por exemplo, pois isto toma tempo. Além disso, pode-se atrair pessoas que gostem de jogos de adivinhação, ou que gostariam de expandir o seu vocabulário. 
 5. Os principais critérios para a qualidade do produto é o quão fácil de jogar e quão divertido o jogo é. Para ser um produto atrativo, é importante também que a interface seja bonita, intuitiva e agradável. E, por último e não menos importante, que o jogo funcione em qualquer dispositivo com acesso a internet, em um site bem apresentável.
 6. Os riscos em relação à não entrega é que o nosso grupo  pode perder uma parte da nota, falhas podem acontecer e esperamos que o desenvolvimento do projeto esteja funcionando plenamente.
+
+Diagrama de Caso de Uso
+
+![Diagrama](https://i.imgur.com/KiAsRgj.png)
