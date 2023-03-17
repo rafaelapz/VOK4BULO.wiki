@@ -21,4 +21,7 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 6) O jogador finaliza o jogo.
 
 ### Especificação de caso de uso
-![p1](https://imgur.com/0FLZf4d)
+![p1](https://i.imgur.com/0FLZf4d.png)
+![p2](https://i.imgur.com/hGnyZmF.png)
+![p3](https://i.imgur.com/seGEhPi.png)
+![p4](https://i.imgur.com/7umoRW6.png)
