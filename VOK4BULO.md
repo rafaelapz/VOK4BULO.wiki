@@ -19,3 +19,6 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 4) O jogador insere uma palavra no espaço 
 5) O sistema valida a palavra
 6) O jogador finaliza o jogo.
+
+### Especificação de caso de uso
+![p1](https://imgur.com/0FLZf4d)
