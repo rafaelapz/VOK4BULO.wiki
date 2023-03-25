@@ -25,3 +25,5 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 ![p2](https://i.imgur.com/hGnyZmF.png)
 ![p3](https://i.imgur.com/seGEhPi.png)
 ![p4](https://i.imgur.com/7umoRW6.png)
+
+![Diagrama de Classe](https://imgur.com/n3XYQlS)
