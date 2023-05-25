@@ -33,4 +33,4 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 ![Diagrama de Sequência](https://i.imgur.com/b19J7du.png)
 
 ### Diagrama de Sequência Completo
-![Diagrama de Sequência Completo](https://i.imgur.com/grKfB2T.png)
+![Diagrama de Sequência Completo](https://i.imgur.com/sqPYF1k.png)
