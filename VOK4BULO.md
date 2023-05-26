@@ -37,3 +37,5 @@ Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicaç�
 
 ### Diagrama de Classe de Projeto
 ![Diagrama de Classe de Projeto](https://i.imgur.com/cjDuLs0.png)
+
+https://www.mediafire.com/file/m4mgdpwacnf7vbe/TG5_e_TG6.mdj/file
