@@ -1,4 +1,4 @@
-# Jogo VOK4BULO]
+# Jogo VOK4BULO
 
 Nosso grupo escolheu como tema o desenvolvimento de um jogo básico em aplicação WEB. 
 
